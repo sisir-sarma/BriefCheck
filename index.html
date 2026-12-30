@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BriefCheck: turn a vague request into a clear brief</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f5f6f8;color:#18212f}
+main{max-width:780px;margin:auto;padding:24px 16px 80px}h1{margin:0}h2{font-size:1.05rem;margin:0 0 8px}
+.card{background:#fff;border:1px solid #dde1e8;border-radius:10px;padding:16px;margin-top:16px}
+textarea,input[type=text]{width:100%;font:inherit;padding:8px;border:1px solid #c5ccd8;border-radius:6px;background:#fff;color:inherit}
+textarea{resize:vertical}#request{min-height:150px}
+button{font:inherit;padding:8px 14px;border-radius:6px;border:1px solid #c5ccd8;background:#fff;color:inherit;cursor:pointer}
+button.primary{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.item{display:flex;gap:8px;align-items:flex-start;margin-bottom:8px}.item textarea{min-height:40px;overflow:hidden}
+.item input[type=checkbox]{margin-top:13px;width:18px;height:18px;flex:none}
+blockquote{margin:0;padding:8px 12px;border-left:4px solid #1d4ed8;background:#f0f4ff;white-space:pre-wrap;overflow-wrap:anywhere}
+#msg{color:#b42318}#status{color:#157347}small{color:#596579}
+</style></head><body><main>
+<h1>BriefCheck</h1><p>Paste a vague project request. Get a draft brief that separates what is confirmed from what you still need to ask.</p>
+<section class="card">
+<label for="request"><b>Client's request</b></label>
+<textarea id="request" placeholder="e.g. Hi, we need a modern website for our restaurant with online ordering..."></textarea>
+<div class="row"><button class="primary" id="generate">Generate brief</button><button id="sample">Try a sample</button><button id="clear">Clear</button></div>
+<div id="msg" role="alert"></div>
+<small>Works on English text using fixed rules in your browser. Nothing you paste is uploaded. Check the draft before sending it.</small>
+</section>
+<div id="result" hidden>
+<section class="card"><h2>Title</h2><input type="text" id="title" aria-label="Brief title"></section>
+<section class="card"><h2>Original request</h2><blockquote id="original"></blockquote></section>
+<div id="sections"></div>
+<div class="row"><button class="primary" id="copy">Copy brief</button><button id="download">Download .txt</button><span id="status" role="status"></span></div>
+<textarea id="fallback" hidden rows="12" aria-label="Brief text to copy"></textarea>
+</div></main>
+<script src="engine.js"></script><script src="app.js"></script></body></html>
