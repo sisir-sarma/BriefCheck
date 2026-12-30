@@ -1,6 +1,6 @@
 [BriefCheck Round 2.pdf]
 (https://github.com/user-attachments/files/37015864/BriefCheck.Round.2.pdf)
-[Uploading BriefCheck Round 2.pdf…]()
+
 # BriefCheck
 Turns a vague project request into an editable draft brief. Built by team Coders for CodeOfDuty, Round 2.
 
