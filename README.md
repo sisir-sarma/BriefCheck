@@ -1,6 +1,3 @@
-[BriefCheck Round 2.pdf]
-(https://github.com/user-attachments/files/37015864/BriefCheck.Round.2.pdf)
-
 # BriefCheck
 Turns a vague project request into an editable draft brief. Built by team Coders for CodeOfDuty, Round 2.
 
@@ -22,3 +19,6 @@ English only. Rules can miss or misread wording, so review the draft before send
 
 ## Run and test
 Open `index.html`. Run the rule tests with `node test.js`.
+
+[BriefCheck Round 2.pdf]
+(https://github.com/user-attachments/files/37015864/BriefCheck.Round.2.pdf)
